@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "us": {
     "current_score": 50.0,
     "analogues": [
@@ -58,60 +58,60 @@
     }
   },
   "tw": {
-    "current_score": 10.1,
+    "current_score": 23.6,
     "analogues": [
       {
-        "date": "2011-08-22",
-        "score": 10.1,
+        "date": "2024-09-06",
+        "score": 23.6,
         "distance": 0.0,
-        "fwd_5d": 3.63,
-        "fwd_10d": 3.27,
-        "fwd_20d": 2.47,
-        "context": "Score near 52w low, Sharp 5d decline of -6.5%, 20d move -15.8%"
+        "fwd_5d": 1.51,
+        "fwd_10d": 3.97,
+        "fwd_20d": 5.71,
+        "context": "5d decline of -3.7%"
       },
       {
-        "date": "2011-08-25",
-        "score": 10.0,
+        "date": "2024-08-28",
+        "score": 23.7,
         "distance": 0.1,
-        "fwd_5d": 4.68,
-        "fwd_10d": 1.86,
-        "fwd_20d": -4.92,
-        "context": "Score near 52w low, 20d move -15.5%"
+        "fwd_5d": -5.71,
+        "fwd_10d": -5.99,
+        "fwd_20d": 2.18,
+        "context": "Extreme Fear zone"
       },
       {
-        "date": "2011-08-23",
-        "score": 10.2,
+        "date": "2024-08-16",
+        "score": 23.7,
         "distance": 0.1,
-        "fwd_5d": 1.27,
-        "fwd_10d": -2.42,
-        "fwd_20d": -0.19,
-        "context": "Score near 52w low, 5d decline of -3.2%, 20d move -14.1%"
+        "fwd_5d": -0.86,
+        "fwd_10d": -0.36,
+        "fwd_20d": -2.64,
+        "context": "5d rally of +4.1%, 20d move -6.0%"
       },
       {
-        "date": "2011-08-19",
-        "score": 10.2,
-        "distance": 0.1,
-        "fwd_5d": 1.39,
-        "fwd_10d": 5.64,
-        "fwd_20d": 1.88,
-        "context": "Score near 52w low, 5d decline of -3.9%, 20d move -16.2%"
-      },
-      {
-        "date": "2020-03-31",
-        "score": 10.3,
+        "date": "2025-05-01",
+        "score": 23.4,
         "distance": 0.2,
-        "fwd_5d": 4.24,
-        "fwd_10d": 6.87,
-        "fwd_20d": 13.23,
-        "context": "Score near 52w low, 5d rally of +4.5%, 20d move -14.3%"
+        "fwd_5d": null,
+        "fwd_10d": null,
+        "fwd_20d": null,
+        "context": "Extreme Fear zone"
+      },
+      {
+        "date": "2025-04-30",
+        "score": 23.4,
+        "distance": 0.2,
+        "fwd_5d": 1.52,
+        "fwd_10d": 7.39,
+        "fwd_20d": 5.5,
+        "context": "5d rally of +3.0%"
       }
     ],
     "summary": {
-      "n_similar": 26,
-      "avg_fwd_20d": 1.28,
-      "win_rate_20d": 45.0,
-      "best_analogue": "2020-03-23",
-      "worst_analogue": "2011-09-02"
+      "n_similar": 84,
+      "avg_fwd_20d": 1.93,
+      "win_rate_20d": 70.0,
+      "best_analogue": "2020-03-19",
+      "worst_analogue": "2020-02-25"
     }
   },
   "jp": {
@@ -172,114 +172,114 @@
     }
   },
   "kr": {
-    "current_score": 16.6,
+    "current_score": 20.9,
     "analogues": [
       {
-        "date": "2022-09-29",
-        "score": 16.6,
-        "distance": 0.0,
-        "fwd_5d": 2.85,
-        "fwd_10d": 2.25,
-        "fwd_20d": 5.65,
-        "context": "Sharp 5d decline of -6.9%, 20d move -11.4%"
-      },
-      {
-        "date": "2026-11-16",
-        "score": 16.4,
+        "date": "2022-03-07",
+        "score": 21.1,
         "distance": 0.2,
-        "fwd_5d": null,
-        "fwd_10d": null,
-        "fwd_20d": null,
+        "fwd_5d": -1.12,
+        "fwd_10d": 2.21,
+        "fwd_20d": 4.07,
         "context": "Extreme Fear zone"
       },
       {
-        "date": "2026-08-07",
-        "score": 16.4,
+        "date": "2018-12-27",
+        "score": 21.1,
         "distance": 0.2,
-        "fwd_5d": 11.49,
-        "fwd_10d": 7.0,
-        "fwd_20d": null,
-        "context": "Score near 52w low, Sharp 5d rally of +14.8%, 20d move +12.8%"
+        "fwd_5d": 0.43,
+        "fwd_10d": 1.78,
+        "fwd_20d": 7.34,
+        "context": "Extreme Fear zone"
       },
       {
-        "date": "2019-01-03",
-        "score": 16.9,
+        "date": "2018-02-09",
+        "score": 20.7,
+        "distance": 0.2,
+        "fwd_5d": 2.17,
+        "fwd_10d": 3.91,
+        "fwd_20d": 5.17,
+        "context": "Score near 52w low, Sharp 5d decline of -6.4%, 20d move -5.3%"
+      },
+      {
+        "date": "2011-09-02",
+        "score": 20.7,
+        "distance": 0.2,
+        "fwd_5d": -2.94,
+        "fwd_10d": -1.59,
+        "fwd_20d": -8.43,
+        "context": "5d rally of +5.0%, 20d move -7.5%"
+      },
+      {
+        "date": "2018-12-26",
+        "score": 21.2,
         "distance": 0.3,
-        "fwd_5d": 3.49,
-        "fwd_10d": 5.69,
-        "fwd_20d": 10.59,
-        "context": "Score near 52w low, 20d move -6.5%"
-      },
-      {
-        "date": "2018-10-30",
-        "score": 16.2,
-        "distance": 0.4,
-        "fwd_5d": 3.72,
-        "fwd_10d": 2.81,
-        "fwd_20d": 4.21,
-        "context": "Score near 52w low, 5d decline of -4.3%, 20d move -14.0%"
+        "fwd_5d": -0.88,
+        "fwd_10d": 2.35,
+        "fwd_20d": 7.38,
+        "context": "Extreme Fear zone"
       }
     ],
     "summary": {
-      "n_similar": 58,
-      "avg_fwd_20d": 4.92,
-      "win_rate_20d": 70.0,
-      "best_analogue": "2026-03-31",
-      "worst_analogue": "2011-08-04"
+      "n_similar": 75,
+      "avg_fwd_20d": 4.41,
+      "win_rate_20d": 81.0,
+      "best_analogue": "2026-03-30",
+      "worst_analogue": "2011-09-01"
     }
   },
   "eu": {
-    "current_score": 58.4,
+    "current_score": 58.2,
     "analogues": [
       {
-        "date": "2025-02-05",
-        "score": 58.4,
+        "date": "2026-10-09",
+        "score": 58.2,
         "distance": 0.0,
-        "fwd_5d": 2.55,
-        "fwd_10d": 3.61,
-        "fwd_20d": 4.14,
-        "context": "20d move +5.5%"
-      },
-      {
-        "date": "2023-03-14",
-        "score": 58.4,
-        "distance": 0.0,
-        "fwd_5d": 0.05,
-        "fwd_10d": -0.27,
-        "fwd_20d": 4.4,
+        "fwd_5d": 0.5,
+        "fwd_10d": -1.7,
+        "fwd_20d": -0.05,
         "context": "Neutral zone"
       },
       {
-        "date": "2017-07-13",
-        "score": 58.4,
+        "date": "2023-11-24",
+        "score": 58.2,
         "distance": 0.0,
-        "fwd_5d": -0.8,
-        "fwd_10d": -0.98,
-        "fwd_20d": -3.44,
+        "fwd_5d": 1.06,
+        "fwd_10d": 3.46,
+        "fwd_20d": 3.42,
+        "context": "20d move +8.9%"
+      },
+      {
+        "date": "2023-11-22",
+        "score": 58.2,
+        "distance": 0.0,
+        "fwd_5d": 0.43,
+        "fwd_10d": 3.02,
+        "fwd_20d": 4.18,
+        "context": "20d move +6.8%"
+      },
+      {
+        "date": "2023-02-24",
+        "score": 58.2,
+        "distance": 0.0,
+        "fwd_5d": 2.78,
+        "fwd_10d": 1.21,
+        "fwd_20d": -1.15,
         "context": "Neutral zone"
       },
       {
-        "date": "2017-06-13",
-        "score": 58.4,
+        "date": "2020-01-15",
+        "score": 58.2,
         "distance": 0.0,
-        "fwd_5d": 0.08,
-        "fwd_10d": -0.55,
-        "fwd_20d": -2.62,
-        "context": "Neutral zone"
-      },
-      {
-        "date": "2017-06-07",
-        "score": 58.4,
-        "distance": 0.0,
-        "fwd_5d": -0.05,
-        "fwd_10d": 0.16,
-        "fwd_20d": -1.98,
+        "fwd_5d": 0.02,
+        "fwd_10d": -0.86,
+        "fwd_20d": 2.27,
         "context": "Neutral zone"
       }
     ],
     "summary": {
-      "n_similar": 853,
-      "avg_fwd_20d": 0.32,
+      "n_similar": 847,
+      "avg_fwd_20d": 0.25,
       "win_rate_20d": 56.0,
       "best_analogue": "2009-07-09",
       "worst_analogue": "2020-02-19"
