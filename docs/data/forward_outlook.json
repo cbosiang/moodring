@@ -1,6 +1,6 @@
 {
   "us_current_score": 49.0,
-  "tw_current_score": 25.6,
+  "tw_current_score": 34.5,
   "us_forward": {
     "spy_fwd_5d": {
       "mean": 0.19,
@@ -104,7 +104,7 @@
       "n": 1195
     }
   },
-  "kr_current_score": 20.9,
+  "kr_current_score": 27.0,
   "kr_forward": {
     "kr_fwd_5d": {
       "mean": 0.28,
