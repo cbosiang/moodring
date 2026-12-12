@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "us": {
     "current_score": 41.6,
     "analogues": [
@@ -287,9 +287,9 @@
   },
   "cross_market": {
     "pattern": "US Neutral + TW Extreme Fear",
-    "n_occurrences": 19,
+    "n_occurrences": 20,
     "avg_fwd_20d_us": 2.61,
     "avg_fwd_20d_tw": 0.42,
-    "last_occurred": "2026-11-06"
+    "last_occurred": "2026-11-16"
   }
 }
