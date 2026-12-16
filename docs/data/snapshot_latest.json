@@ -15,7 +15,7 @@
     "SPY_vs_52w_high_pct": null,
     "SPY_5d_return_pct": null,
     "SPY_20d_return_pct": null,
-    "VIX": 24.61,
+    "VIX": 24.24,
     "US_10Y_yield": 4.86
   },
   "tw_market": {
@@ -29,16 +29,16 @@
     "TSMC_vs_52w_high_pct": 78.4
   },
   "tw_retail_indicators": {
-    "margin_balance": 8462189,
-    "margin_5d_change_pct": -0.52,
+    "margin_balance": 8496831,
+    "margin_5d_change_pct": -0.4,
     "margin_5d_trend": "DECREASING",
-    "institutional_net_TWD": -283.1,
-    "retail_net_est_TWD": 283.1,
-    "foreign_net_TWD": -89.8,
+    "institutional_net_TWD": 46.1,
+    "retail_net_est_TWD": -46.1,
+    "foreign_net_TWD": 0.6,
     "foreign_consecutive_days": 1,
-    "foreign_consecutive_direction": "sell",
-    "TSMC_margin_balance": 28243,
-    "TSMC_margin_30d_change_pct": -19.81
+    "foreign_consecutive_direction": "buy",
+    "TSMC_margin_balance": 28639,
+    "TSMC_margin_30d_change_pct": -18.68
   },
   "jp_market": {
     "NIKKEI_close": 58033.11,
@@ -59,17 +59,17 @@
     "kr_moodring_score": 37.7
   },
   "eu_market": {
-    "STOXX50_close": 6075.15,
-    "STOXX50_RSI14": 55.5,
-    "STOXX50_SMA20": 6110.28,
-    "STOXX50_vs_52w_high_pct": 92.7,
-    "STOXX50_5d_return_pct": -1.83,
-    "STOXX50_20d_return_pct": -4.3,
-    "eu_moodring_score": 59.0
+    "STOXX50_close": 5978.61,
+    "STOXX50_RSI14": 56.6,
+    "STOXX50_SMA20": 6098.61,
+    "STOXX50_vs_52w_high_pct": 91.3,
+    "STOXX50_5d_return_pct": -3.16,
+    "STOXX50_20d_return_pct": -3.76,
+    "eu_moodring_score": 56.7
   },
   "global_context": {
-    "Gold": 3701.0,
-    "USDJPY": 162.05,
-    "USDTWD": 33.08
+    "Gold": 3680.0,
+    "USDJPY": 162.02,
+    "USDTWD": 33.06
   }
 }
