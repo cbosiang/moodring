@@ -8,68 +8,68 @@
     "behavioral_params": "Kahneman & Tversky (1979), Banerjee (1992)"
   },
   "us_market": {
-    "SPY_close": 696.15,
-    "SPY_RSI14": 38.8,
-    "SPY_SMA20": 718.06,
-    "SPY_SMA60": 748.18,
-    "SPY_vs_52w_high_pct": 89.4,
-    "SPY_5d_return_pct": -3.95,
-    "SPY_20d_return_pct": -4.95,
-    "VIX": 23.77,
-    "US_10Y_yield": 4.89
+    "SPY_close": 716.91,
+    "SPY_RSI14": 44.4,
+    "SPY_SMA20": 717.4,
+    "SPY_SMA60": 747.33,
+    "SPY_vs_52w_high_pct": 92.0,
+    "SPY_5d_return_pct": 1.91,
+    "SPY_20d_return_pct": -1.82,
+    "VIX": 20.46,
+    "US_10Y_yield": 4.98
   },
   "tw_market": {
-    "TAIEX_close": 38267.0,
-    "TAIEX_RSI14": 45.8,
-    "TAIEX_SMA20": 38850.0,
-    "TAIEX_vs_52w_high_pct": 76.8,
-    "TAIEX_5d_return_pct": -1.58,
-    "TAIEX_20d_return_pct": -0.42,
-    "TSMC_close": 2090.0,
-    "TSMC_vs_52w_high_pct": 81.1
+    "TAIEX_close": 36867.0,
+    "TAIEX_RSI14": 39.9,
+    "TAIEX_SMA20": 38858.0,
+    "TAIEX_vs_52w_high_pct": 74.0,
+    "TAIEX_5d_return_pct": -4.57,
+    "TAIEX_20d_return_pct": -8.28,
+    "TSMC_close": null,
+    "TSMC_vs_52w_high_pct": null
   },
   "tw_retail_indicators": {
-    "margin_balance": 8496831,
-    "margin_5d_change_pct": -0.4,
-    "margin_5d_trend": "DECREASING",
-    "institutional_net_TWD": 129.5,
-    "retail_net_est_TWD": -129.5,
+    "margin_balance": 8531870,
+    "margin_5d_change_pct": 0.41,
+    "margin_5d_trend": "INCREASING",
+    "institutional_net_TWD": 155.8,
+    "retail_net_est_TWD": -155.8,
     "foreign_net_TWD": -96.2,
     "foreign_consecutive_days": 1,
     "foreign_consecutive_direction": "sell",
-    "TSMC_margin_balance": 28639,
-    "TSMC_margin_30d_change_pct": -18.68
+    "TSMC_margin_balance": 28596,
+    "TSMC_margin_30d_change_pct": -18.81
   },
   "jp_market": {
-    "NIKKEI_close": 59765.96,
-    "NIKKEI_RSI14": 54.3,
-    "NIKKEI_SMA20": 59070.58,
-    "NIKKEI_vs_52w_high_pct": 82.6,
-    "NIKKEI_5d_return_pct": -0.08,
-    "NIKKEI_20d_return_pct": 1.26,
+    "NIKKEI_close": 58033.11,
+    "NIKKEI_RSI14": 52.3,
+    "NIKKEI_SMA20": 59033.49,
+    "NIKKEI_vs_52w_high_pct": 80.2,
+    "NIKKEI_5d_return_pct": -2.23,
+    "NIKKEI_20d_return_pct": -1.41,
     "jp_moodring_score": 23.4
   },
   "kr_market": {
-    "KOSPI_close": 5153.66,
-    "KOSPI_RSI14": 56.7,
-    "KOSPI_SMA20": 5104.33,
-    "KOSPI_vs_52w_high_pct": 56.5,
-    "KOSPI_5d_return_pct": -3.69,
-    "KOSPI_20d_return_pct": 0.31,
+    "KOSPI_close": 5039.69,
+    "KOSPI_RSI14": 58.8,
+    "KOSPI_SMA20": 5103.54,
+    "KOSPI_vs_52w_high_pct": 55.3,
+    "KOSPI_5d_return_pct": -4.2,
+    "KOSPI_20d_return_pct": -0.55,
     "kr_moodring_score": 35.6
   },
   "eu_market": {
-    "STOXX50_close": 5948.72,
-    "STOXX50_RSI14": 44.0,
-    "STOXX50_SMA20": 6089.81,
-    "STOXX50_vs_52w_high_pct": 90.8,
-    "STOXX50_5d_return_pct": -4.21,
-    "STOXX50_20d_return_pct": -3.34,
-    "eu_moodring_score": 51.8
+    "STOXX50_close": 6051.28,
+    "STOXX50_RSI14": 46.7,
+    "STOXX50_SMA20": 6086.68,
+    "STOXX50_vs_52w_high_pct": 92.4,
+    "STOXX50_5d_return_pct": -1.14,
+    "STOXX50_20d_return_pct": -1.02,
+    "eu_moodring_score": 58.9
   },
   "global_context": {
-    "Gold": 3703.0,
-    "USDJPY": 162.07,
-    "USDTWD": 33.08
+    "Gold": 3726.0,
+    "USDJPY": 161.56,
+    "USDTWD": 33.11
   }
 }
