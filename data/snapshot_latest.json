@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "data_sources": {
     "market_prices": "Yahoo Finance (yfinance)",
     "tw_margin": "FinMind API (TWSE OpenData)",
@@ -19,44 +19,44 @@
     "US_10Y_yield": 4.89
   },
   "tw_market": {
-    "TAIEX_close": 36102.0,
-    "TAIEX_RSI14": 40.9,
-    "TAIEX_SMA20": 39024.0,
-    "TAIEX_vs_52w_high_pct": 72.5,
-    "TAIEX_5d_return_pct": -7.38,
-    "TAIEX_20d_return_pct": -9.95,
-    "TSMC_close": 2020.0,
-    "TSMC_vs_52w_high_pct": 78.4
+    "TAIEX_close": 38267.0,
+    "TAIEX_RSI14": 45.8,
+    "TAIEX_SMA20": 38850.0,
+    "TAIEX_vs_52w_high_pct": 76.8,
+    "TAIEX_5d_return_pct": -1.58,
+    "TAIEX_20d_return_pct": -0.42,
+    "TSMC_close": 2090.0,
+    "TSMC_vs_52w_high_pct": 81.1
   },
   "tw_retail_indicators": {
     "margin_balance": 8496831,
     "margin_5d_change_pct": -0.4,
     "margin_5d_trend": "DECREASING",
-    "institutional_net_TWD": 46.1,
-    "retail_net_est_TWD": -46.1,
-    "foreign_net_TWD": 0.6,
+    "institutional_net_TWD": 129.5,
+    "retail_net_est_TWD": -129.5,
+    "foreign_net_TWD": -96.2,
     "foreign_consecutive_days": 1,
-    "foreign_consecutive_direction": "buy",
+    "foreign_consecutive_direction": "sell",
     "TSMC_margin_balance": 28639,
     "TSMC_margin_30d_change_pct": -18.68
   },
   "jp_market": {
-    "NIKKEI_close": 58198.21,
-    "NIKKEI_RSI14": 55.0,
-    "NIKKEI_SMA20": 59074.86,
-    "NIKKEI_vs_52w_high_pct": 80.4,
-    "NIKKEI_5d_return_pct": -3.02,
-    "NIKKEI_20d_return_pct": -2.45,
-    "jp_moodring_score": 15.4
+    "NIKKEI_close": 59765.96,
+    "NIKKEI_RSI14": 54.3,
+    "NIKKEI_SMA20": 59070.58,
+    "NIKKEI_vs_52w_high_pct": 82.6,
+    "NIKKEI_5d_return_pct": -0.08,
+    "NIKKEI_20d_return_pct": 1.26,
+    "jp_moodring_score": 23.4
   },
   "kr_market": {
-    "KOSPI_close": 5010.04,
-    "KOSPI_RSI14": 58.4,
-    "KOSPI_SMA20": 5104.93,
-    "KOSPI_vs_52w_high_pct": 55.0,
-    "KOSPI_5d_return_pct": -5.97,
-    "KOSPI_20d_return_pct": 0.84,
-    "kr_moodring_score": 37.7
+    "KOSPI_close": 5153.66,
+    "KOSPI_RSI14": 56.7,
+    "KOSPI_SMA20": 5104.33,
+    "KOSPI_vs_52w_high_pct": 56.5,
+    "KOSPI_5d_return_pct": -3.69,
+    "KOSPI_20d_return_pct": 0.31,
+    "kr_moodring_score": 35.6
   },
   "eu_market": {
     "STOXX50_close": 5948.72,
@@ -68,8 +68,8 @@
     "eu_moodring_score": 51.8
   },
   "global_context": {
-    "Gold": 3678.0,
-    "USDJPY": 162.21,
-    "USDTWD": 33.1
+    "Gold": 3703.0,
+    "USDJPY": 162.07,
+    "USDTWD": 33.08
   }
 }
