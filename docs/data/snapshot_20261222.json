@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-22",
+  "data_sources": {
+    "market_prices": "Yahoo Finance (yfinance)",
+    "tw_margin": "FinMind API (TWSE OpenData)",
+    "tw_institutional": "FinMind API (三大法人)",
+    "scoring_method": "Rolling 252-day Z-score normalization",
+    "behavioral_params": "Kahneman & Tversky (1979), Banerjee (1992)"
+  },
+  "us_market": {
+    "SPY_close": 731.48,
+    "SPY_RSI14": 47.6,
+    "SPY_SMA20": 718.07,
+    "SPY_SMA60": 743.7,
+    "SPY_vs_52w_high_pct": 94.2,
+    "SPY_5d_return_pct": 5.22,
+    "SPY_20d_return_pct": 6.39,
+    "VIX": 17.0,
+    "US_10Y_yield": 5.01
+  },
+  "tw_market": {
+    "TAIEX_close": 38667.0,
+    "TAIEX_RSI14": 39.3,
+    "TAIEX_SMA20": 39033.0,
+    "TAIEX_vs_52w_high_pct": 77.6,
+    "TAIEX_5d_return_pct": 7.11,
+    "TAIEX_20d_return_pct": -3.63,
+    "TSMC_close": 2145.0,
+    "TSMC_vs_52w_high_pct": 83.3
+  },
+  "tw_retail_indicators": {
+    "margin_balance": 8464746,
+    "margin_5d_change_pct": 0.03,
+    "margin_5d_trend": "FLAT",
+    "institutional_net_TWD": -191.3,
+    "retail_net_est_TWD": 191.3,
+    "foreign_net_TWD": -158.1,
+    "foreign_consecutive_days": 1,
+    "foreign_consecutive_direction": "sell",
+    "TSMC_margin_balance": 27413,
+    "TSMC_margin_30d_change_pct": -21.04
+  },
+  "jp_market": {
+    "NIKKEI_close": 61013.6,
+    "NIKKEI_RSI14": 51.5,
+    "NIKKEI_SMA20": 59491.04,
+    "NIKKEI_vs_52w_high_pct": 84.3,
+    "NIKKEI_5d_return_pct": 4.84,
+    "NIKKEI_20d_return_pct": 4.04,
+    "jp_moodring_score": 28.4
+  },
+  "kr_market": {
+    "KOSPI_close": 5173.41,
+    "KOSPI_RSI14": 44.5,
+    "KOSPI_SMA20": 5155.82,
+    "KOSPI_vs_52w_high_pct": 56.8,
+    "KOSPI_5d_return_pct": 3.26,
+    "KOSPI_20d_return_pct": 3.34,
+    "kr_moodring_score": 34.9
+  },
+  "eu_market": {
+    "STOXX50_close": 6160.26,
+    "STOXX50_RSI14": 51.8,
+    "STOXX50_SMA20": 6099.9,
+    "STOXX50_vs_52w_high_pct": 94.0,
+    "STOXX50_5d_return_pct": 1.4,
+    "STOXX50_20d_return_pct": 1.41,
+    "eu_moodring_score": 66.9
+  },
+  "global_context": {
+    "Gold": 3611.0,
+    "USDJPY": 161.57,
+    "USDTWD": 33.11
+  }
+}
