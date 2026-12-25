@@ -41,12 +41,12 @@
     "TSMC_margin_30d_change_pct": -20.23
   },
   "jp_market": {
-    "NIKKEI_close": 60245.04,
-    "NIKKEI_RSI14": 52.8,
-    "NIKKEI_SMA20": 59882.79,
-    "NIKKEI_vs_52w_high_pct": 83.3,
-    "NIKKEI_5d_return_pct": -0.39,
-    "NIKKEI_20d_return_pct": 2.61,
+    "NIKKEI_close": 60615.39,
+    "NIKKEI_RSI14": 53.1,
+    "NIKKEI_SMA20": 59806.1,
+    "NIKKEI_vs_52w_high_pct": 83.8,
+    "NIKKEI_5d_return_pct": 1.42,
+    "NIKKEI_20d_return_pct": 5.42,
     "jp_moodring_score": 25.8
   },
   "kr_market": {
@@ -69,7 +69,7 @@
   },
   "global_context": {
     "Gold": 3647.0,
-    "USDJPY": 161.79,
+    "USDJPY": 161.8,
     "USDTWD": 32.98
   }
 }

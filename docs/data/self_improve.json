@@ -47,9 +47,9 @@
     },
     "jp": {
       "full_ic_20d": -0.0683,
-      "recent_ic_20d": -0.2857,
+      "recent_ic_20d": -0.2794,
       "ic_trend": "improving",
-      "ic_change_pct": 318.3,
+      "ic_change_pct": 309.1,
       "score_mean_60d": 20.4,
       "score_std_60d": 16.5,
       "zone_distribution_60d": {

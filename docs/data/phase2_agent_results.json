@@ -73,26 +73,26 @@
     "adjusted_score_delta": 0,
     "sentiment_level": "FEARFUL",
     "conviction": "MEDIUM",
-    "narrative": "日股 這週跌了 -0.4%，日圓走向讓人頭大...日經新聞說 BOJ 可能再升息，渡邊太太的外幣 carry trade 都在撤。NISA 裡的高配當股還撐著，但其他部位要不要減？心裡不踏實。",
+    "narrative": "日股 這週跌了 +1.4%，日圓走向讓人頭大...日經新聞說 BOJ 可能再升息，渡邊太太的外幣 carry trade 都在撤。NISA 裡的高配當股還撐著，但其他部位要不要減？心裡不踏實。",
     "key_factors": [
-      "日經 RSI 52.8 中性",
-      "5 日報酬 -0.4% — 溫和下跌",
-      "20 日報酬 +2.6% — 中等回調",
+      "日經 RSI 53.1 中性",
+      "5 日報酬 +1.4% — 小幅反彈",
+      "20 日報酬 +5.4% — 中等回調",
       "USDJPY 161.8 — 日圓偏弱，出口股獲利"
     ],
     "what_quant_misses": "BOJ 利率決策和日圓套利交易平倉是目前日股最大不確定因素，非技術指標可以量化。日圓一旦快速升值（如 USD/JPY 跌破 155），可能引發套利交易大規模平倉。",
     "forward_outlook": "偏觀望。日圓方向是關鍵變數，需觀察 BOJ 訊號。RSI 接近超賣提供技術反彈可能性，但需美股配合提供方向。",
-    "narrative_en": "Nikkei at 60,245. RSI 52.8 (neutral). 5d return -0.4%. 20d return +2.6%. Moodring score 25.8 (fearful — contrarian opportunity building).",
-    "narrative_tw": "日股 這週跌了 -0.4%，日圓走向讓人頭大...日經新聞說 BOJ 可能再升息，渡邊太太的外幣 carry trade 都在撤。NISA 裡的高配當股還撐著，但其他部位要不要減？心裡不踏實。",
+    "narrative_en": "Nikkei at 60,615. RSI 53.1 (neutral). 5d return +1.4%. 20d return +5.4%. Moodring score 25.8 (fearful — contrarian opportunity building).",
+    "narrative_tw": "日股 這週跌了 +1.4%，日圓走向讓人頭大...日經新聞說 BOJ 可能再升息，渡邊太太的外幣 carry trade 都在撤。NISA 裡的高配當股還撐著，但其他部位要不要減？心裡不踏實。",
     "key_factors_tw": [
-      "日經 RSI 52.8 中性",
-      "5 日報酬 -0.4% — 溫和下跌",
-      "20 日報酬 +2.6% — 中等回調",
+      "日經 RSI 53.1 中性",
+      "5 日報酬 +1.4% — 小幅反彈",
+      "20 日報酬 +5.4% — 中等回調",
       "USDJPY 161.8 — 日圓偏弱，出口股獲利"
     ],
     "watch_for_tw": "USDJPY 161.8 — 日圓升破 150 將觸發套利平倉，是最大尾部風險；BOJ 下次利率決策時間點及措辭是最重要催化劑；RSI 技術超賣提供反彈可能，但需美股穩定配合。",
     "action": "逢低布局",
-    "cross_market_summary": "日經 Moodring 25.8 恐懼；RSI 52.8 中性；20 日 +2.6%；USDJPY 161.8 日圓偏弱（利出口）。"
+    "cross_market_summary": "日經 Moodring 25.8 恐懼；RSI 53.1 中性；20 日 +5.4%；USDJPY 161.8 日圓偏弱（利出口）。"
   },
   "kr_agent": {
     "adjusted_score_delta": 0,
