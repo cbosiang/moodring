@@ -2,10 +2,10 @@
   "date": "2026-12-31",
   "markets": {
     "us": {
-      "full_ic_20d": -0.1704,
-      "recent_ic_20d": 0.126,
+      "full_ic_20d": -0.1703,
+      "recent_ic_20d": 0.1219,
       "ic_trend": "decaying",
-      "ic_change_pct": -26.1,
+      "ic_change_pct": -28.4,
       "score_mean_60d": 57.4,
       "score_std_60d": 14.3,
       "zone_distribution_60d": {
@@ -17,7 +17,7 @@
       },
       "health": "warning",
       "flags": [
-        "IC decaying: recent 0.126 vs historical -0.1704",
+        "IC decaying: recent 0.1219 vs historical -0.1703",
         "Calibration stale: 2026-03-25 (281d ago)"
       ],
       "calibration_stale": true,
@@ -89,9 +89,9 @@
     },
     "eu": {
       "full_ic_20d": -0.06,
-      "recent_ic_20d": -0.0958,
+      "recent_ic_20d": -0.0956,
       "ic_trend": "improving",
-      "ic_change_pct": 59.7,
+      "ic_change_pct": 59.3,
       "score_mean_60d": 63.6,
       "score_std_60d": 7.4,
       "zone_distribution_60d": {
@@ -103,7 +103,7 @@
       },
       "health": "poor",
       "flags": [
-        "Weak IC: -0.0958",
+        "Weak IC: -0.0956",
         "Calibration stale: 2026-03-25 (281d ago)"
       ],
       "calibration_stale": true,
@@ -113,9 +113,9 @@
   "system_health": {
     "overall": "poor",
     "active_flags": [
-      "US: IC decaying: recent 0.126 vs historical -0.1704",
+      "US: IC decaying: recent 0.1219 vs historical -0.1703",
       "TW: IC decaying: recent 0.4198 vs historical -0.1062",
-      "EU: Weak IC: -0.0958",
+      "EU: Weak IC: -0.0956",
       "US: Calibration stale: 2026-03-25 (281d ago)",
       "TW: Calibration stale: 2026-03-25 (281d ago)",
       "JP: Calibration stale: 2026-08-01 (152d ago)",

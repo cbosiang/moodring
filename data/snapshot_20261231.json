@@ -8,15 +8,15 @@
     "behavioral_params": "Kahneman & Tversky (1979), Banerjee (1992)"
   },
   "us_market": {
-    "SPY_close": 729.61,
-    "SPY_RSI14": 53.3,
-    "SPY_SMA20": 721.26,
-    "SPY_SMA60": 740.73,
-    "SPY_vs_52w_high_pct": 94.0,
-    "SPY_5d_return_pct": 0.12,
-    "SPY_20d_return_pct": -0.96,
-    "VIX": 16.82,
-    "US_10Y_yield": 5.06
+    "SPY_close": 722.82,
+    "SPY_RSI14": 61.3,
+    "SPY_SMA20": 720.58,
+    "SPY_SMA60": 739.83,
+    "SPY_vs_52w_high_pct": 93.1,
+    "SPY_5d_return_pct": -1.58,
+    "SPY_20d_return_pct": -1.85,
+    "VIX": 17.83,
+    "US_10Y_yield": 5.2
   },
   "tw_market": {
     "TAIEX_close": 39076.0,
@@ -25,20 +25,20 @@
     "TAIEX_vs_52w_high_pct": 78.4,
     "TAIEX_5d_return_pct": 1.06,
     "TAIEX_20d_return_pct": -5.93,
-    "TSMC_close": 2150.0,
-    "TSMC_vs_52w_high_pct": 83.4
+    "TSMC_close": null,
+    "TSMC_vs_52w_high_pct": null
   },
   "tw_retail_indicators": {
-    "margin_balance": 8533190,
-    "margin_5d_change_pct": -0.35,
-    "margin_5d_trend": "DECREASING",
-    "institutional_net_TWD": -214.1,
-    "retail_net_est_TWD": 214.1,
+    "margin_balance": 8546814,
+    "margin_5d_change_pct": 0.05,
+    "margin_5d_trend": "FLAT",
+    "institutional_net_TWD": -199.4,
+    "retail_net_est_TWD": 199.4,
     "foreign_net_TWD": -214.7,
     "foreign_consecutive_days": 2,
     "foreign_consecutive_direction": "sell",
-    "TSMC_margin_balance": 26844,
-    "TSMC_margin_30d_change_pct": -17.92
+    "TSMC_margin_balance": 27042,
+    "TSMC_margin_30d_change_pct": -17.31
   },
   "jp_market": {
     "NIKKEI_close": 61060.46,
@@ -59,17 +59,17 @@
     "kr_moodring_score": 29.7
   },
   "eu_market": {
-    "STOXX50_close": 6311.32,
-    "STOXX50_RSI14": 58.1,
-    "STOXX50_SMA20": 6169.55,
-    "STOXX50_vs_52w_high_pct": 96.3,
-    "STOXX50_5d_return_pct": 2.24,
-    "STOXX50_20d_return_pct": 2.83,
-    "eu_moodring_score": 72.8
+    "STOXX50_close": 6300.81,
+    "STOXX50_RSI14": 57.1,
+    "STOXX50_SMA20": 6169.03,
+    "STOXX50_vs_52w_high_pct": 96.2,
+    "STOXX50_5d_return_pct": 2.07,
+    "STOXX50_20d_return_pct": 2.66,
+    "eu_moodring_score": 72.3
   },
   "global_context": {
-    "Gold": 3572.0,
-    "USDJPY": 162.49,
-    "USDTWD": 33.09
+    "Gold": 3588.0,
+    "USDJPY": 162.94,
+    "USDTWD": 33.12
   }
 }
