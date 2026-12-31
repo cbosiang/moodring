@@ -1,76 +1,76 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "markets": {
     "us": {
       "full_ic_20d": -0.1704,
-      "recent_ic_20d": 0.1259,
+      "recent_ic_20d": 0.126,
       "ic_trend": "decaying",
       "ic_change_pct": -26.1,
-      "score_mean_60d": 57.9,
-      "score_std_60d": 14.7,
+      "score_mean_60d": 57.4,
+      "score_std_60d": 14.3,
       "zone_distribution_60d": {
         "extreme_fear": 2,
         "fear": 3,
-        "neutral": 26,
+        "neutral": 27,
         "greed": 21,
-        "extreme_greed": 8
+        "extreme_greed": 7
       },
       "health": "warning",
       "flags": [
-        "IC decaying: recent 0.1259 vs historical -0.1704",
-        "Calibration stale: 2026-03-25 (280d ago)"
+        "IC decaying: recent 0.126 vs historical -0.1704",
+        "Calibration stale: 2026-03-25 (281d ago)"
       ],
       "calibration_stale": true,
-      "calibration_days_ago": 280
+      "calibration_days_ago": 281
     },
     "tw": {
       "full_ic_20d": -0.1062,
       "recent_ic_20d": 0.4198,
       "ic_trend": "decaying",
       "ic_change_pct": 295.3,
-      "score_mean_60d": 33.2,
-      "score_std_60d": 26.4,
+      "score_mean_60d": 32.0,
+      "score_std_60d": 25.4,
       "zone_distribution_60d": {
-        "extreme_fear": 33,
+        "extreme_fear": 34,
         "fear": 9,
         "neutral": 3,
         "greed": 8,
-        "extreme_greed": 7
+        "extreme_greed": 6
       },
       "health": "good",
       "flags": [
         "IC decaying: recent 0.4198 vs historical -0.1062",
-        "Calibration stale: 2026-03-25 (280d ago)"
+        "Calibration stale: 2026-03-25 (281d ago)"
       ],
       "calibration_stale": true,
-      "calibration_days_ago": 280
+      "calibration_days_ago": 281
     },
     "jp": {
       "full_ic_20d": -0.0683,
-      "recent_ic_20d": -0.2894,
+      "recent_ic_20d": -0.287,
       "ic_trend": "improving",
-      "ic_change_pct": 323.7,
-      "score_mean_60d": 18.3,
-      "score_std_60d": 13.3,
+      "ic_change_pct": 320.2,
+      "score_mean_60d": 17.7,
+      "score_std_60d": 12.2,
       "zone_distribution_60d": {
-        "extreme_fear": 44,
+        "extreme_fear": 45,
         "fear": 12,
-        "neutral": 4,
+        "neutral": 3,
         "greed": 0,
         "extreme_greed": 0
       },
       "health": "good",
       "flags": [
-        "Calibration stale: 2026-08-01 (151d ago)"
+        "Calibration stale: 2026-08-01 (152d ago)"
       ],
       "calibration_stale": true,
-      "calibration_days_ago": 151
+      "calibration_days_ago": 152
     },
     "kr": {
       "full_ic_20d": -0.1095,
-      "recent_ic_20d": -0.1728,
+      "recent_ic_20d": -0.1712,
       "ic_trend": "improving",
-      "ic_change_pct": 57.8,
+      "ic_change_pct": 56.3,
       "score_mean_60d": 22.1,
       "score_std_60d": 12.1,
       "zone_distribution_60d": {
@@ -82,45 +82,45 @@
       },
       "health": "good",
       "flags": [
-        "Calibration stale: 2026-03-25 (280d ago)"
+        "Calibration stale: 2026-03-25 (281d ago)"
       ],
       "calibration_stale": true,
-      "calibration_days_ago": 280
+      "calibration_days_ago": 281
     },
     "eu": {
-      "full_ic_20d": -0.0601,
-      "recent_ic_20d": -0.0953,
+      "full_ic_20d": -0.06,
+      "recent_ic_20d": -0.0958,
       "ic_trend": "improving",
-      "ic_change_pct": 58.6,
-      "score_mean_60d": 63.4,
-      "score_std_60d": 7.3,
+      "ic_change_pct": 59.7,
+      "score_mean_60d": 63.6,
+      "score_std_60d": 7.4,
       "zone_distribution_60d": {
         "extreme_fear": 0,
         "fear": 0,
-        "neutral": 21,
-        "greed": 35,
+        "neutral": 20,
+        "greed": 36,
         "extreme_greed": 4
       },
       "health": "poor",
       "flags": [
-        "Weak IC: -0.0953",
-        "Calibration stale: 2026-03-25 (280d ago)"
+        "Weak IC: -0.0958",
+        "Calibration stale: 2026-03-25 (281d ago)"
       ],
       "calibration_stale": true,
-      "calibration_days_ago": 280
+      "calibration_days_ago": 281
     }
   },
   "system_health": {
     "overall": "poor",
     "active_flags": [
-      "US: IC decaying: recent 0.1259 vs historical -0.1704",
+      "US: IC decaying: recent 0.126 vs historical -0.1704",
       "TW: IC decaying: recent 0.4198 vs historical -0.1062",
-      "EU: Weak IC: -0.0953",
-      "US: Calibration stale: 2026-03-25 (280d ago)",
-      "TW: Calibration stale: 2026-03-25 (280d ago)",
-      "JP: Calibration stale: 2026-08-01 (151d ago)",
-      "KR: Calibration stale: 2026-03-25 (280d ago)",
-      "EU: Calibration stale: 2026-03-25 (280d ago)"
+      "EU: Weak IC: -0.0958",
+      "US: Calibration stale: 2026-03-25 (281d ago)",
+      "TW: Calibration stale: 2026-03-25 (281d ago)",
+      "JP: Calibration stale: 2026-08-01 (152d ago)",
+      "KR: Calibration stale: 2026-03-25 (281d ago)",
+      "EU: Calibration stale: 2026-03-25 (281d ago)"
     ],
     "last_calibration": "2026-08-01",
     "recommendation": "Signal degradation detected. Consider recalibration."
