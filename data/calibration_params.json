@@ -62,19 +62,17 @@
     "reason": "Default equal-weight calibration (KR not yet calibrated)"
   },
   "eu": {
-    "rsi_weight": 0.33,
-    "vs_high_weight": 0.34,
-    "momentum_weight": 0.33,
-    "vs_high_floor": 80.0,
+    "rsi_weight": 0.2,
+    "vs_high_weight": 0.6,
+    "momentum_weight": 0.2,
+    "vs_high_floor": 85.0,
     "vs_high_range": 15.0,
-    "momentum_range": 30.0,
-    "calibration_date": "2026-03-25",
-    "ic_at_calibration": null,
-    "ic_insample": null,
-    "ic_oos": null,
-    "ic_estimated_post": null,
-    "reason": "Default equal-weight calibration (EU not yet calibrated)",
-    "last_checked": "2026-09-01",
-    "health_at_check": "poor"
+    "momentum_range": 20.0,
+    "calibration_date": "2027-01-01",
+    "ic_at_calibration": -0.3023,
+    "ic_insample": -0.4755,
+    "ic_oos": -0.3357,
+    "ic_estimated_post": -0.3357,
+    "reason": "Auto-recalibrated: IC -0.3023 → OOS -0.3357 (in-sample -0.4755) | weights rsi=0.20 high=0.60 mom=0.20 | floor=85.0 h_range=15.0 m_range=20.0"
   }
 }
