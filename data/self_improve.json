@@ -103,11 +103,10 @@
       },
       "health": "poor",
       "flags": [
-        "Weak IC: -0.0947",
-        "Calibration stale: 2026-03-25 (282d ago)"
+        "Weak IC: -0.0947"
       ],
-      "calibration_stale": true,
-      "calibration_days_ago": 282
+      "calibration_stale": false,
+      "calibration_days_ago": 0
     }
   },
   "system_health": {
@@ -119,17 +118,9 @@
       "US: Calibration stale: 2026-03-25 (282d ago)",
       "TW: Calibration stale: 2026-03-25 (282d ago)",
       "JP: Calibration stale: 2026-08-01 (153d ago)",
-      "KR: Calibration stale: 2026-03-25 (282d ago)",
-      "EU: Calibration stale: 2026-03-25 (282d ago)"
+      "KR: Calibration stale: 2026-03-25 (282d ago)"
     ],
-    "last_calibration": "2026-08-01",
-    "recommendation": "Signal degradation detected. Consider recalibration.",
-    "last_recalibration": {
-      "date": "2027-01-01",
-      "markets": [
-        "eu"
-      ],
-      "trigger": "auto"
-    }
+    "last_calibration": "2027-01-01",
+    "recommendation": "Signal degradation detected. Consider recalibration."
   }
 }
